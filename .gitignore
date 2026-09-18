@@ -1,0 +1,4 @@
+.DS_Store
+
+# Source project for 0923-cna-mcp; only its static build is published.
+/0923-cna-mcp-src/
